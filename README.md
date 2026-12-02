@@ -1,7 +1,7 @@
 # data-science-portfolio
 # Welcome to My Data Science Portfolio
 
-Hi, I'm **<Norah Chen>**! 👋 
+Hi, I'm Norah Chen! 👋 
 I am an aspiring data analyst with a passion for extracting meaningful insights from data. I enjoy using data visualization to tell compelling business stories and solve real-world problems.
 
 ## 🛠️ Technical Skills
